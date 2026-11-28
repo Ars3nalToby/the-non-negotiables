@@ -167,7 +167,7 @@ const feeM = f => { const m = f.match(/[\d.]+/); return m ? parseFloat(m[0]) : 0
 const inTotal = MOVES_IN.reduce((s,m) => s + feeM(m.fee), 0);
 const outTotal = MOVES_OUT.reduce((s,m) => s + feeM(m.fee), 0);
 const net = inTotal - outTotal;
-$('#dl-net').textContent = `${net >= 0 ? '' : '+'}£${Math.abs(net).toFixed(net % 1 ? 1 : 0)}m`;
+$('#dl-net').textContent = `${net >= 0 ? '' : '-'}£${Math.abs(net).toFixed(net % 1 ? 1 : 0)}m`;
 $('#dl-inout').textContent = `${MOVES_IN.length} in, ${MOVES_OUT.length} out. Refining a title-winning squad rather than rebuilding one.`;
 
 /* Three windows, in order: the summer deadline just gone, the January
