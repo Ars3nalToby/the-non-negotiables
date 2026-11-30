@@ -120,7 +120,7 @@ const FIXTURES = [
       {who:'Mikel Arteta', role:'manager', quote:'that\u2019s what we need: our front players generating chances, opportunities', source:'ESPN', url:'https://www.espn.com/soccer/story/_/id/50636048/mikel-arteta-arsenal-man-city-gyokeres'},
       {who:'Enzo Maresca', role:'Manchester City manager', quote:'We need to wait for the apology.', source:'ESPN', url:'https://www.espn.com/soccer/story/_/id/50635950/man-city-apology-var-gyokeres-handball'}
     ]}},
-  {n:13,ko:'2026-12-02T20:15:00+00:00', opp:'bre', v:'A', tv:'Sky Sports', moved:true, checked:'2026-11-11'},
+  {n:13,ko:'2026-12-02T20:15:00+00:00', opp:'bre', v:'A', tv:'Sky Sports', moved:true, checked:'2026-12-01'},
   {n:14,ko:'2026-12-05T15:00:00+00:00', opp:'tot', v:'A'},
   {n:15,ko:'2026-12-12T15:00:00+00:00', opp:'bou', v:'H', warn:'Arsenal have said this is set to move \u2014 Bournemouth are in Europa League action the preceding Thursday.'},
   {n:16,ko:'2026-12-19T15:00:00+00:00', opp:'mun', v:'H'},
