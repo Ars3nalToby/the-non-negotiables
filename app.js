@@ -125,9 +125,9 @@ const FIXTURES = [
       {who:'Mikel Arteta', role:'manager', quote:'We are very, very disappointed in the manner that we have conceded the goal because it\u2019s something that we have trained this morning', source:'The Independent via Yahoo Sports', url:'https://sports.yahoo.com/soccer/articles/mikel-arteta-furious-arsenal-players-231513257.html'},
       {who:'Mikel Arteta', role:'manager', quote:'So it\u2019s not a coincidence, it\u2019s not bad luck', source:'Hayters TV via Yahoo Sports', url:'https://sports.yahoo.com/soccer/articles/arteta-p-d-off-arsenal-231400860.html'}
     ]}},
-  {n:14,ko:'2026-12-05T15:00:00+00:00', opp:'tot', v:'A'},
-  {n:15,ko:'2026-12-12T15:00:00+00:00', opp:'bou', v:'H', warn:'Arsenal have said this is set to move \u2014 Bournemouth are in Europa League action the preceding Thursday.'},
-  {n:16,ko:'2026-12-19T15:00:00+00:00', opp:'mun', v:'H'},
+  {n:14,ko:'2026-12-06T16:30:00+00:00', opp:'tot', v:'A', tv:'Sky Sports', moved:true, checked:'2026-12-04'},
+  {n:15,ko:'2026-12-13T14:00:00+00:00', opp:'bou', v:'H', tv:'Sky Sports', moved:true, checked:'2026-12-04'},
+  {n:16,ko:'2026-12-20T16:30:00+00:00', opp:'mun', v:'H', tv:'Sky Sports', moved:true, checked:'2026-12-04'},
   {n:17,ko:'2026-12-27T19:00:00+00:00', opp:'cry', v:'A', tv:'Sky Sports', moved:true, checked:'2026-09-11'},
   {n:18,ko:'2026-12-30T19:30:00+00:00', opp:'ful', v:'A', tv:'Sky Sports', moved:true, checked:'2026-09-11'},
   {n:19,ko:'2027-01-02T15:00:00+00:00', opp:'ips', v:'H'},
