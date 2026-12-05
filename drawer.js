@@ -20,7 +20,7 @@ function awayLinks(club, koDate){
     {b:'Compare nightly rates', s:'Google Hotels', u:`https://www.google.com/search?q=${enc('hotels near ' + place)}&hl=en-GB`},
     {b:'Gigs that weekend', s:'Songkick · ' + club.city, u:`https://www.songkick.com/search?query=${enc(club.city)}&type=locations`},
     {b:'What’s on in town', s:'Skiddle · ' + club.city, u:`https://www.skiddle.com/whats-on/${enc(club.city)}/`},
-    {b:'Everything else on', s:'Eventbrite', u:`https://www.eventbrite.co.uk/d/united-kingdom--${enc(club.city.toLowerCase())}/events/`},
+    {b:'Everything else on', s:'Eventbrite', u:`https://www.eventbrite.co.uk/d/united-kingdom--${enc(club.city.toLowerCase().replace(/\s+/g,'-'))}/events/`},
     {b:'Getting there', s:'Maps · ' + club.station, u:`https://www.google.com/maps/search/?api=1&query=${enc(place)}`},
     {b:'Trains', s:'Trainline', u:'https://www.thetrainline.com/'},
     {b:'Official tickets', s:'Arsenal.com', u:'https://www.arsenal.com/tickets'}
