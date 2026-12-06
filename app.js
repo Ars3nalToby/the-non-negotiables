@@ -125,7 +125,12 @@ const FIXTURES = [
       {who:'Mikel Arteta', role:'manager', quote:'We are very, very disappointed in the manner that we have conceded the goal because it\u2019s something that we have trained this morning', source:'The Independent via Yahoo Sports', url:'https://sports.yahoo.com/soccer/articles/mikel-arteta-furious-arsenal-players-231513257.html'},
       {who:'Mikel Arteta', role:'manager', quote:'So it\u2019s not a coincidence, it\u2019s not bad luck', source:'Hayters TV via Yahoo Sports', url:'https://sports.yahoo.com/soccer/articles/arteta-p-d-off-arsenal-231400860.html'}
     ]}},
-  {n:14,ko:'2026-12-06T16:30:00+00:00', opp:'tot', v:'A', tv:'Sky Sports', moved:true, checked:'2026-12-04'},
+  {n:14,ko:'2026-12-06T16:30:00+00:00', opp:'tot', v:'A', tv:'Sky Sports', moved:true, checked:'2026-12-07', result:'D 1-1', scorers:'Gabriel',
+    reaction:{notes:[
+      {who:'Mikel Arteta', role:'manager', quote:'Since the 7th of August, we\u2019re in December now, we lost one game.', source:'Arseblog News', url:'https://arseblog.news/2026/12/arteta-reacts-spurs-dec-2026/'},
+      {who:'Mikel Arteta', role:'manager', quote:'I just applaud their effort, their commitment, their desire to never give up', source:'Arseblog News', url:'https://arseblog.news/2026/12/arteta-reacts-spurs-dec-2026/'},
+      {who:'Mikel Arteta', role:'manager', quote:'we were lacking more threat, and we were lacking one or two positions to help them more', source:'Arseblog News', url:'https://arseblog.news/2026/12/arteta-reacts-spurs-dec-2026/'}
+    ]}},
   {n:15,ko:'2026-12-13T14:00:00+00:00', opp:'bou', v:'H', tv:'Sky Sports', moved:true, checked:'2026-12-04'},
   {n:16,ko:'2026-12-20T16:30:00+00:00', opp:'mun', v:'H', tv:'Sky Sports', moved:true, checked:'2026-12-04'},
   {n:17,ko:'2026-12-27T19:00:00+00:00', opp:'cry', v:'A', tv:'Sky Sports', moved:true, checked:'2026-09-11'},
